@@ -18,34 +18,6 @@ No.| Topic| Description
 11| HashMap| Key-value data storage
 12| Modules| Organizing Rust code
 
-Project Structure
-
-Rust-Examples-TH/
-├── 01-hello-world/
-│   └── main.rs
-├── 02-variables/
-│   └── main.rs
-├── 03-data-types/
-│   └── main.rs
-├── 04-conditions/
-│   └── main.rs
-├── 05-loops/
-│   └── main.rs
-├── 06-functions/
-│   └── main.rs
-├── 07-arrays-vectors/
-│   └── main.rs
-├── 08-ownership/
-│   └── main.rs
-├── 09-struct-enum/
-│   └── main.rs
-├── 10-error-handling/
-│   └── main.rs
-├── 11-hashmap/
-│   └── main.rs
-└── 12-modules/
-    └── main.rs
-
 Requirements
 
 - Rust
